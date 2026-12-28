@@ -1,5 +1,5 @@
 # XPaster website
 
-The website, support page and privacy policy of XPaster, an iOS app by Can into Space.
+XPaster's website has moved to https://caninto.space/xpaster.
 
-https://canintospace.github.io/xpaster/
+These pages only redirect there from the old address, https://canintospace.github.io/xpaster/.
