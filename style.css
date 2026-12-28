@@ -27,7 +27,9 @@ p, ul { margin: .5rem 0; }
 .hero .icon { width: 5rem; height: 5rem; border-radius: 1.15rem; display: block; }
 .hero h1 { font-size: clamp(2.1rem, 5.5vw, 3.4rem); letter-spacing: -.025em; margin: 1.5rem 0 1rem; }
 .hero p { font-size: 1.2rem; max-width: 30rem; }
-.soon { font-weight: 600; margin-top: 1.5rem; }
+.get { display: inline-block; margin-top: 1rem; padding: .75rem 1.5rem; border-radius: 2rem; background: var(--link); color: var(--card); font-weight: 600; text-decoration: none; }
+.get:focus-visible { border-radius: 2rem; }
+.hero .need { font-size: 1rem; }
 .shot { justify-self: center; width: min(100%, 21rem); height: 31rem; overflow: hidden; border: .5rem solid #0d0c0b; border-bottom: 0; border-radius: 3rem 3rem 0 0; }
 .shot img { display: block; width: 100%; height: auto; }
 .band { background: var(--card); padding: 4rem 0; }
